@@ -1,5 +1,4 @@
-from bisect import*
-import os
+from bisect import*;import os
 d=os.listdir('/input')[0]
 g=open('/input/'+d)
 o=''
