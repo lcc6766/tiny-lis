@@ -1,9 +1,8 @@
-from bisect import*;import os
-d=os.listdir('/input')[0]
-g=open('/input/'+d)
-o=''
-for _ in range(int(next(g))):
- a=[];next(g)
- for v in map(int,next(g).split()):k=bisect_left(a,v);a[k:k+1]=v,
- o+=f'{len(a)}\n'
-open('/output/'+d[:-2]+'out','w').write(o)
+import os,sys
+from bisect import*
+t=os.listdir('/input')[0]
+sys.stdout=open('/output/'+t[:-2]+'out','w')
+for s in list(open('/input/'+t))[2::2]:
+ i=[]
+ for n in map(int,s.split()):y=bisect_left(i,n);i[y:y+1]=n,
+ print(len(i))
